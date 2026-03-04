@@ -77,6 +77,8 @@ async def main():
             # Server mode
             import uvicorn
             
+import utils.transport
+import utils.session
             logger.info(f"Starting server on {settings.host}:{settings.port}")
             
             config = uvicorn.Config(

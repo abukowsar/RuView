@@ -420,6 +420,8 @@ if settings.is_development and settings.enable_test_endpoints:
 if __name__ == "__main__":
     import uvicorn
     
+import utils.transport
+import utils.session
     uvicorn.run(
         "src.api.main:app",
         host=settings.host,
